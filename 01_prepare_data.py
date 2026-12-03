@@ -4,13 +4,14 @@ import numpy as np
 import matplotlib.pyplot as plt
 import seaborn as sns
 
+
 ROOT = Path(__file__).resolve().parent
-DATA_DIR = ROOT / "data"
-OUT_DIR = ROOT / "outputs"
+DATA_DIR = ROOT / "Raw_Data"
+OUT_DIR = ROOT / "01_Prepared_Data"
 DATA_DIR.mkdir(exist_ok=True)
 OUT_DIR.mkdir(exist_ok=True)
 
-# Put the downloaded CSV inside data/ and change this name if needed.
+# Put the original dataset inside Raw_Data
 CSV_PATH = DATA_DIR / "ONINE_FOOD_DELIVERY_ANALYSIS (1).csv"
 if not CSV_PATH.exists():
     csv_files = list(DATA_DIR.glob("*.csv"))
